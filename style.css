@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+  
+  label, input, button {
+    font-size: 16px;
+    margin: 5px 0;
+  }
+  
+  button {
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .info {
+    margin-top: 20px;
+  }
+  
+  .info div {
+    margin-bottom: 5px;
+  }
+  
+  a {
+    color: blue;
+    text-decoration: underline;
+  }
+  

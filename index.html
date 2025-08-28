@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscar Pessoa por CPF</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Buscar Pessoa por CPF</h2>
+
+  <label for="cpf">Digite o CPF:</label>
+  <input type="text" id="cpf" placeholder="Ex: 123.456.789-00">
+  <button onclick="buscarPessoa()">Buscar</button>
+
+  <div class="info">
+    <div><strong>Imagem:</strong> <span id="imagem"></span></div>
+    <div><strong>Nome:</strong> <span id="nome"></span></div>
+    <div><strong>Sobrenome:</strong> <span id="sobrenome"></span></div>
+    <div><strong>Cidade:</strong> <span id="cidade"></span></div>
+    <div><strong>País:</strong> <span id="pais"></span></div>
+    <div><strong>Link:</strong> <span id="link"></span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
